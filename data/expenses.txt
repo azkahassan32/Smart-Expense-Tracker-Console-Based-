@@ -1,0 +1,2 @@
+Expense: buying chocolates | Amount: 200
+Expense: buying books | Amount: 800 | Frequency: weekly
